@@ -1,0 +1,204 @@
+Order_ID,Order_Date,Customer_Name,Gender,Age,State,Product,Category,Quantity,Unit_Price,Discount,Sales_Rep,Payment_Method,Order_Status,Sales,Rating
+ORD0016,2026-06-21,Esther Yusuf,Female,32,Plateau,Mouse,Accessories,1,18000,0.05,James,POS,Completed,17100.0,4.6
+ORD0010,2026-02-10,Mary Adeyemi,Female,24,,Mouse,Accessories,1,16200,0.05,Grace,Transfer,Completed,15390.0,2.7
+ORD0116,2026-07-09,Aisha Adeyemi,Male,62,Nasarawa,Office Chair,Furniture,4,85500,0.05,James,Transfer,Completed,324900.0,5.0
+ORD0079,2026-06-30,,Female,38,Plateau,Smartphone,Electronics,5,252000,0.0,Esther,Card,Pending,1260000.0,4.0
+ORD0067,2026-02-07,Joseph Adeyemi,Female,51,Nasarawa,Smartphone,Electronics,7,280000,0.1,Esther,Card,Completed,1764000.0,2.6
+ORD0046,2026-06-13,Chinedu Eze,Female,54,Enugu,Router,Networking,4,49500,0.0,Daniel,Cash,Completed,198000.0,4.2
+ORD0144,2026-01-15,Emeka Adeyemi,Male,46,Kaduna,Office Chair,Furniture,5,99750,0.0,Mary,Card,Returned,498750.0,3.5
+ORD0178,2026-02-13,Ruth Yusuf,Female,32,Lagos,Monitor,Electronics,2,183750,0.15,Esther,Transfer,Completed,312375.0,3.6
+ORD0011,2026-07-12,Grace Adeyemi,Male,54,Abuja FCT,Keyboard,Accessories,4,36750,0.05,James,Cash,Completed,139650.0,2.2
+ORD0181,2026-05-26,Mary Eze,Female,30,Kaduna,External Drive,Storage,2,85000,0.1,Mary,Cash,Returned,153000.0,4.1
+ORD0070,2026-07-02,Joseph Adeyemi,Female,48,Plateau,Office Table,Furniture,7,220500,0.0,Grace,POS,Pending,1543500.0,3.1
+ORD0163,2026-05-10,Paul Eze,Male,23,Benue,Headset,Accessories,7,30800,0.0,Daniel,Cash,Completed,215600.0,4.0
+ORD0167,2026-07-08,Ruth Eze,Female,31,Nasarawa,Laptop,Electronics,4,472500,0.1,James,Card,Cancelled,1701000.0,3.6
+ORD0188,2026-04-28,Sarah Yusuf,Male,56,Enugu,Printer,Electronics,2,180000,0.05,James,Card,Pending,342000.0,4.3
+ORD0057,2026-07-04,Grace Ibrahim,Female,64,Enugu,External Drive,Storage,3,93500,0.05,James,Transfer,Completed,266475.0,2.4
+ORD0191,2026-02-13,Ruth Yusuf,Male,20,Plateau,Desk,Furniture,6,157500,0.02,Esther,Transfer,Pending,926100.0,2.3
+ORD0019,2026-02-07,Joseph Eze,Female,22,Kaduna,Keyboard,Accessories,3,36750,0.0,Mary,Transfer,Returned,110250.0,2.0
+ORD0080,2026-02-09,Esther Johnson,Male,53,Rivers,Office Table,Furniture,3,220500,0.05,Esther,Transfer,Pending,628425.0,4.4
+ORD0056,2026-06-22,James Williams,Female,62,Kogi,Mouse,Accessories,5,19800,0.02,Esther,Cash,Completed,97020.0,2.7
+ORD0146,2026-05-04,Grace Adeyemi,Female,32,Nasarawa,Printer,Electronics,3,180000,0.0,Samuel,Card,Completed,540000.0,3.6
+ORD0177,2026-06-23,Joseph Adeyemi,Male,20,Kogi,Router,Networking,6,55000,0.02,Mary,POS,Completed,323400.0,2.8
+ORD0098,2026-03-31,Esther Adeyemi,Male,55,Nasarawa,Router,Networking,7,49500,0.1,Mary,Card,Completed,311850.0,3.4
+ORD0096,2026-06-13,James Yusuf,Female,40,,Keyboard,Accessories,5,35000,0.02,James,Card,Returned,171500.0,3.5
+ORD0031,2026-06-24,Mary Eze,Female,40,Nasarawa,Monitor,Electronics,6,192500,0.02,Daniel,Transfer,Completed,1131900.0,3.3
+ORD0127,2026-05-26,Mary Eze,Female,54,Enugu,Laptop,Electronics,6,495000,0.02,James,Cash,Returned,2910600.0,3.5
+ORD0017,2026-04-11,Fatima Johnson,Male,34,Benue,Laptop,Electronics,2,405000,0.05,Mary,Transfer,Pending,769500.0,2.8
+ORD0174,2026-05-05,Samuel Bello,Female,63,Kaduna,Headset,Accessories,3,28000,0.1,Esther,Card,Returned,75600.0,2.2
+ORD0087,2026-05-03,Mary Yusuf,Female,43,Kaduna,External Drive,Storage,5,89250,0.15,James,Cash,Completed,379312.5,4.0
+ORD0164,2026-07-12,John Adeyemi,Female,29,Rivers,External Drive,Storage,5,89250,0.15,Grace,Cash,Completed,379312.5,3.0
+ORD0125,2026-02-15,Samuel Okafor,Female,46,Benue,Office Table,Furniture,3,220500,0.05,Samuel,Transfer,Cancelled,628425.0,3.3
+ORD0066,2026-02-26,Chinedu Smith,Male,65,Lagos,Printer,Electronics,6,162000,0.1,Samuel,Cash,Returned,874800.0,3.9
+ORD0069,2026-03-25,David Musa,Female,22,Nasarawa,Desk,Furniture,1,135000,0.02,Esther,Cash,Completed,132300.0,2.1
+ORD0128,2026-07-06,Paul Smith,Female,54,Kogi,Headset,Accessories,1,30800,0.1,Daniel,POS,Returned,27720.0,4.7
+ORD0068,2026-03-20,John Ibrahim,Female,47,Lagos,Printer,Electronics,1,198000,0.0,Mary,Card,Completed,198000.0,2.2
+ORD0077,2026-01-25,Ruth Bello,Female,27,Abuja FCT,Router,Networking,1,60500,0.15,James,Cash,Completed,51425.0,4.6
+ORD0101,2026-06-28,Emeka Johnson,Male,36,Benue,Mouse,Accessories,1,18000,0.15,Samuel,Cash,Returned,15300.0,3.4
+ORD0140,2026-03-04,Elizabeth Williams,Female,32,Kogi,Printer,Electronics,3,162000,0.02,Samuel,Transfer,Pending,476280.0,3.0
+ORD0138,2026-01-23,Grace Musa,Female,27,Kogi,Keyboard,Accessories,1,36750,0.05,Esther,Card,Completed,34912.5,3.4
+ORD0166,2026-05-01,Joseph Smith,Male,54,Kogi,Mouse,Accessories,1,19800,0.1,Grace,Cash,Completed,17820.0,2.8
+ORD0085,2026-04-05,Emeka Bello,Male,22,Nasarawa,Headset,Accessories,3,28000,0.05,Esther,Cash,Completed,79800.0,2.4
+ORD0083,2026-04-10,Blessing Williams,Male,60,Abuja FCT,Router,Networking,5,57750,0.05,James,Transfer,Completed,274312.5,3.2
+ORD0199,2026-03-14,Peter Williams,Male,38,Abuja FCT,Mouse,Accessories,3,18000,0.1,Mary,Card,Completed,48600.0,4.4
+ORD0094,2026-04-21,Ruth Musa,Female,60,Kaduna,Office Table,Furniture,5,189000,0.02,Grace,Cash,Cancelled,926100.0,4.3
+ORD0039,2026-04-03,James Johnson,Male,20,Kano,Desk,Furniture,7,150000,0.15,Daniel,Cash,Returned,892500.0,3.9
+ORD0025,2026-04-20,Mary Bello,Female,19,Plateau,Headset,Accessories,5,30800,0.02,Daniel,POS,Cancelled,150920.0,2.6
+ORD0097,2026-07-20,Aisha Eze,Male,26,Kano,Keyboard,Accessories,7,36750,0.15,Grace,Cash,Cancelled,218662.5,
+ORD0112,2026-01-27,Ruth Johnson,Male,48,Plateau,Monitor,Electronics,5,175000,0.02,Daniel,POS,Completed,857500.0,2.1
+ORD0030,2026-06-09,James Ibrahim,Male,50,Abuja FCT,External Drive,Storage,7,76500,0.15,Mary,Cash,Completed,455175.0,2.9
+ORD0020,2026-03-11,Elizabeth Smith,Female,46,Abuja FCT,Office Table,Furniture,1,220500,0.1,Grace,POS,Completed,198450.0,2.1
+ORD0061,2026-01-30,Grace Bello,Female,62,Kogi,Printer,Electronics,2,198000,0.02,James,Transfer,Completed,388080.0,4.0
+ORD0155,2026-03-03,Esther Okafor,Female,64,Lagos,Keyboard,Accessories,4,38500,,Daniel,POS,Pending,150920.0,3.2
+ORD0168,2026-02-28,James Johnson,Male,50,Benue,Office Chair,Furniture,3,85500,0.15,Daniel,Transfer,Pending,218025.0,3.9
+ORD0091,2026-04-07,John Musa,Female,55,Kaduna,Office Chair,Furniture,5,95000,0.05,Samuel,POS,Pending,451250.0,2.8
+ORD0006,2026-05-14,Chinedu Eze,Female,59,Kaduna,Office Chair,Furniture,4,95000,0.02,Esther,Cash,Completed,372400.0,4.0
+ORD0129,2026-06-02,Blessing Eze,Male,21,Rivers,Keyboard,Accessories,3,35000,0.15,Grace,Cash,Returned,89250.0,4.3
+ORD0119,2026-02-16,Emeka Smith,Female,33,Rivers,Office Table,Furniture,2,220500,0.0,Daniel,POS,Cancelled,441000.0,4.4
+ORD0193,2026-06-07,Samuel Bello,Male,33,Benue,Desk,Furniture,7,150000,0.02,Grace,POS,Pending,1029000.0,2.3
+ORD0143,2026-02-27,James Williams,Male,43,Nasarawa,Office Table,Furniture,7,220500,0.05,Esther,Transfer,Cancelled,1466325.0,2.3
+ORD0190,2026-06-18,Esther Eze,Male,21,Benue,Printer,Electronics,1,180000,0.05,Grace,Transfer,Pending,171000.0,3.8
+ORD0176,2026-06-10,Sarah Yusuf,Male,49,Benue,External Drive,Storage,3,76500,0.1,Daniel,POS,Returned,206550.0,4.3
+ORD0074,2026-02-16,Emeka Adeyemi,Male,39,Kano,Mouse,Accessories,5,18900,0.1,Grace,Card,Returned,85050.0,2.8
+ORD0173,2026-07-13,Elizabeth Yusuf,Female,23,Enugu,Desk,Furniture,1,150000,0.02,James,Cash,Completed,147000.0,2.5
+ORD0099,2026-06-29,Emeka Adeyemi,Female,41,Benue,Office Table,Furniture,6,220500,0.0,James,Cash,Completed,1323000.0,2.7
+ORD0032,2026-06-25,,Male,46,Kano,Router,Networking,1,57750,0.0,Mary,Card,Completed,57750.0,2.5
+ORD0013,2026-06-20,Grace Johnson,Male,53,Lagos,Office Chair,Furniture,7,99750,0.15,Daniel,Card,Returned,593512.5,2.4
+ORD0036,2026-04-26,Sarah Ibrahim,Female,64,Abuja FCT,Desk,Furniture,6,165000,0.15,Grace,POS,Cancelled,841500.0,2.5
+ORD0121,2026-03-27,Elizabeth Johnson,Female,24,Kogi,Router,Networking,1,49500,0.02,James,Card,Completed,48510.0,3.2
+ORD0043,2026-05-04,Fatima Eze,Male,50,Abuja FCT,Office Table,Furniture,4,220500,0.02,Daniel,Cash,Pending,864360.0,2.5
+ORD0076,2026-01-28,Daniel Adeyemi,Female,56,Enugu,Smartphone,Electronics,3,294000,0.0,James,Card,Returned,882000.0,2.4
+ORD0151,2026-06-18,Samuel Bello,Female,28,Plateau,Office Table,Furniture,1,210000,0.1,Daniel,POS,Completed,189000.0,3.8
+ORD0139,2026-06-04,John Johnson,Male,58,Benue,Office Chair,Furniture,2,95000,0.15,Mary,POS,Cancelled,161500.0,4.7
+ORD0052,2026-06-19,Daniel Johnson,Male,44,Kano,Laptop,Electronics,6,495000,0.15,Mary,Cash,Cancelled,2524500.0,
+ORD0123,2026-06-17,Samuel Okafor,Female,40,Lagos,External Drive,Storage,3,89250,0.15,James,POS,Cancelled,227587.5,4.5
+ORD0165,2026-01-10,Mary Williams,Female,47,Enugu,Router,Networking,6,49500,0.02,James,Cash,Pending,291060.0,4.6
+ORD0042,2026-01-04,Aisha Musa,Female,41,Lagos,Router,Networking,1,49500,0.15,Mary,Cash,Pending,42075.0,2.7
+ORD0120,2026-03-30,Grace Williams,Female,32,Kano,Laptop,Electronics,6,450000,0.0,James,Cash,Completed,2700000.0,3.1
+ORD0115,2026-04-21,Emeka Johnson,Female,39,Kogi,Office Chair,Furniture,3,99750,0.02,James,Transfer,Pending,293265.0,3.4
+ORD0027,2026-07-01,Aisha Williams,Female,44,Nasarawa,External Drive,Storage,7,89250,0.15,Samuel,Transfer,Completed,531037.5,3.5
+ORD0136,2026-02-02,Mary Eze,Female,41,Abuja FCT,Printer,Electronics,2,162000,0.05,Grace,Cash,Completed,307800.0,2.2
+ORD0102,2026-07-13,Aisha Okafor,Female,45,Benue,Mouse,Accessories,1,18900,0.05,Mary,Transfer,Returned,17955.0,4.6
+ORD0113,2026-05-25,Samuel Bello,Female,38,Kano,External Drive,Storage,5,76500,0.02,Esther,POS,Completed,374850.0,3.5
+ORD0003,2026-01-15,Emeka Musa,Female,64,Abuja FCT,Headset,Accessories,4,30800,0.1,Grace,Card,Pending,110880.0,3.0
+ORD0078,2026-03-24,Paul Williams,Female,58,Kogi,Office Chair,Furniture,2,104500,0.0,Esther,POS,Completed,209000.0,2.7
+ORD0047,2026-04-23,Chinedu Smith,Male,30,Lagos,Office Chair,Furniture,7,104500,0.15,James,Card,Completed,621775.0,4.4
+ORD0118,2026-04-12,Chinedu Yusuf,Female,29,Abuja FCT,Printer,Electronics,4,189000,0.1,Samuel,POS,Completed,680400.0,4.8
+ORD0145,2026-04-02,Joseph Adeyemi,Male,38,Kogi,Office Chair,Furniture,1,104500,0.1,Daniel,POS,Returned,94050.0,4.8
+ORD0086,2026-03-05,John Adeyemi,Female,46,Rivers,Headset,Accessories,3,30800,0.0,Daniel,Cash,Cancelled,92400.0,2.3
+ORD0137,2026-03-30,Elizabeth Bello,Male,59,Kaduna,Office Table,Furniture,5,189000,0.05,Daniel,Transfer,Pending,897750.0,4.9
+ORD0037,2026-02-27,Peter Adeyemi,Male,43,Kogi,Smartphone,Electronics,1,308000,0.05,Mary,Cash,Returned,292600.0,4.1
+ORD0110,2026-07-20,Michael Okafor,Female,39,Kaduna,Headset,Accessories,5,29400,0.0,Mary,Transfer,Cancelled,147000.0,4.4
+ORD0062,2026-03-04,Paul Smith,Male,39,Benue,Smartphone,Electronics,3,280000,0.15,Samuel,Cash,Completed,714000.0,2.6
+ORD0023,2026-02-06,John Smith,Female,26,Enugu,Laptop,Electronics,6,405000,0.1,Daniel,Card,Completed,2187000.0,3.2
+ORD0142,2026-06-13,Chinedu Okafor,Male,52,Kaduna,Monitor,Electronics,6,192500,0.15,Samuel,POS,Cancelled,981750.0,3.4
+ORD0195,2026-02-01,Fatima Williams,Male,33,Plateau,Desk,Furniture,6,165000,0.02,Grace,Transfer,Cancelled,970200.0,4.6
+ORD0034,2026-03-07,Aisha Johnson,Female,40,Plateau,External Drive,Storage,7,85000,0.1,Daniel,Cash,Completed,535500.0,4.3
+ORD0012,2026-01-15,Blessing Johnson,Female,59,Abuja FCT,Keyboard,Accessories,3,36750,0.0,James,POS,Cancelled,110250.0,4.3
+ORD0198,2026-02-18,Grace Ibrahim,Female,55,Nasarawa,External Drive,Storage,2,89250,0.1,Samuel,Card,Returned,160650.0,
+ORD0162,2026-01-14,Mary Musa,Female,19,Lagos,Laptop,Electronics,4,495000,0.02,Samuel,Cash,Returned,1940400.0,5.0
+ORD0007,2026-04-05,Ruth Okafor,Female,32,Rivers,Router,Networking,2,55000,0.1,Esther,Card,Pending,99000.0,2.4
+ORD0028,2026-02-17,Paul Smith,Male,21,Abuja FCT,External Drive,Storage,5,76500,0.1,James,POS,Completed,344250.0,4.3
+ORD0194,2026-04-28,Elizabeth Johnson,Male,37,Rivers,Printer,Electronics,4,198000,0.05,Grace,Cash,Completed,752400.0,3.7
+ORD0005,2026-04-02,Esther Musa,Male,24,Rivers,Router,Networking,5,60500,0.02,Daniel,Transfer,Completed,296450.0,4.5
+ORD0033,2026-06-22,Samuel Musa,Female,18,Rivers,Headset,Accessories,7,30800,0.0,Esther,POS,Returned,215600.0,2.2
+ORD0105,2026-04-06,Aisha Smith,Female,31,Rivers,Printer,Electronics,4,189000,0.02,Esther,Card,Pending,740880.0,3.3
+ORD0148,2026-07-11,Paul Okafor,Female,41,Kano,Mouse,Accessories,4,16200,0.05,Daniel,POS,Returned,61560.0,2.5
+ORD0153,2026-04-26,James Bello,Female,39,Lagos,Laptop,Electronics,5,405000,0.0,Mary,Transfer,Completed,2025000.0,3.1
+ORD0147,2026-01-27,Ruth Okafor,Female,63,Enugu,Headset,Accessories,7,30800,0.1,James,Cash,Cancelled,194040.0,3.8
+ORD0011,2026-07-12,Grace Adeyemi,Male,54,Abuja FCT,Keyboard,Accessories,4,36750,0.05,James,Cash,Completed,139650.0,2.2
+ORD0063,2026-07-16,Mary Smith,Male,22,Plateau,Headset,Accessories,5,25200,0.1,Daniel,Cash,Cancelled,113400.0,3.9
+ORD0114,2026-04-25,Joseph Smith,Female,46,Kogi,External Drive,Storage,3,93500,0.15,Daniel,POS,Completed,238425.0,3.2
+ORD0149,2026-01-09,Blessing Johnson,Female,65,Enugu,Headset,Accessories,1,30800,0.1,Grace,Card,Returned,27720.0,2.1
+ORD0169,2026-05-06,Fatima Yusuf,Female,42,Nasarawa,Router,Networking,2,57750,0.05,Samuel,Cash,Completed,109725.0,2.7
+ORD0001,2026-05-02,Fatima Eze,Male,40,Rivers,Keyboard,Accessories,5,36750,0.15,Samuel,POS,Completed,156187.5,4.7
+ORD0183,2026-06-22,Sarah Williams,Female,64,Lagos,Monitor,Electronics,1,192500,0.1,Esther,Transfer,Cancelled,173250.0,4.9
+ORD0156,2026-07-22,Mary Bello,Female,29,Lagos,Monitor,Electronics,4,175000,0.02,Grace,Cash,Completed,686000.0,2.5
+ORD0071,2026-06-27,Mary Adeyemi,Male,36,Kogi,Mouse,Accessories,3,19800,0.15,Samuel,Transfer,Pending,50490.0,2.8
+ORD0126,2026-06-07,Elizabeth Eze,Male,56,Kaduna,External Drive,Storage,4,85000,0.0,Samuel,Cash,Returned,340000.0,2.2
+ORD0065,2026-03-13,James Smith,Male,43,Kano,Office Chair,Furniture,2,99750,0.1,Mary,Transfer,Returned,179550.0,4.5
+ORD0045,2026-03-31,Emeka Musa,Female,51,Abuja FCT,Printer,Electronics,5,180000,0.02,James,Card,Pending,882000.0,4.5
+ORD0133,2026-01-29,Joseph Bello,Male,20,,Smartphone,Electronics,3,308000,0.05,Mary,POS,Completed,877800.0,2.0
+ORD0029,2026-02-06,,Female,46,Benue,External Drive,Storage,6,93500,0.05,Esther,Cash,Completed,532950.0,3.9
+ORD0041,2026-01-10,David Smith,Female,22,Kaduna,Keyboard,Accessories,6,36750,0.15,Mary,POS,Completed,187425.0,2.7
+ORD0109,2026-05-08,Emeka Musa,Female,34,Nasarawa,Mouse,Accessories,6,18000,0.05,Daniel,Cash,Returned,102600.0,4.0
+ORD0182,2026-03-12,Sarah Musa,Male,59,Kano,Office Table,Furniture,7,220500,0.15,Grace,POS,Pending,1311975.0,2.3
+ORD0124,2026-04-18,Samuel Okafor,Female,19,Lagos,Monitor,Electronics,1,175000,0.15,Daniel,Transfer,Completed,148750.0,
+ORD0159,2026-04-04,Paul Smith,Male,48,Kano,Monitor,Electronics,7,157500,0.1,Samuel,POS,Pending,992250.0,4.0
+ORD0026,2026-01-21,David Smith,Female,37,Rivers,Headset,Accessories,4,28000,0.0,Daniel,Cash,Completed,112000.0,2.6
+ORD0024,2026-07-19,James Eze,Female,55,Rivers,Office Chair,Furniture,4,85500,0.05,Grace,Transfer,Completed,324900.0,3.7
+ORD0154,2026-04-14,Chinedu Okafor,Male,20,,Router,Networking,2,49500,0.1,James,Transfer,Completed,89100.0,3.7
+ORD0186,2026-04-18,Chinedu Yusuf,Female,50,Lagos,Laptop,Electronics,7,472500,0.0,Samuel,Cash,Returned,3307500.0,3.0
+ORD0082,2026-07-31,Grace Williams,Male,37,Benue,External Drive,Storage,2,89250,0.1,Grace,Card,Completed,160650.0,4.6
+ORD0040,2026-07-09,Blessing Yusuf,Female,22,Kano,Headset,Accessories,7,28000,0.0,Mary,POS,Cancelled,196000.0,2.7
+ORD0171,2026-02-24,Michael Williams,Male,43,Kano,Keyboard,Accessories,5,31500,,Esther,Transfer,Completed,154350.0,4.2
+ORD0048,2026-01-19,Emeka Ibrahim,Male,53,Enugu,Laptop,Electronics,1,472500,0.15,Daniel,POS,Completed,401625.0,3.2
+ORD0095,2026-02-20,Peter Smith,Male,31,Rivers,Mouse,Accessories,4,16200,0.02,James,Transfer,Completed,63504.0,4.5
+ORD0157,2026-05-16,Aisha Johnson,Male,49,Abuja FCT,Printer,Electronics,6,162000,0.1,Grace,Transfer,Returned,874800.0,2.8
+ORD0044,2026-01-29,James Smith,Male,29,Nasarawa,Printer,Electronics,2,198000,0.05,Samuel,Card,Completed,376200.0,4.0
+ORD0141,2026-01-17,David Okafor,Female,39,Benue,Office Chair,Furniture,4,104500,0.05,Mary,Transfer,Completed,397100.0,2.4
+ORD0004,2026-06-16,Mary Yusuf,Female,21,Enugu,Headset,Accessories,3,25200,0.15,Grace,Transfer,Completed,64260.0,4.9
+ORD0106,2026-03-15,Grace Williams,Male,50,Lagos,Office Chair,Furniture,5,99750,0.02,Samuel,Card,Cancelled,488775.0,2.1
+ORD0054,2026-03-31,Aisha Williams,Male,56,Abuja FCT,Monitor,Electronics,7,175000,0.05,Samuel,Cash,Completed,1163750.0,3.2
+ORD0134,2026-07-06,Paul Eze,Female,41,Plateau,Headset,Accessories,1,29400,0.15,Daniel,Cash,Completed,24990.0,2.8
+ORD0184,2026-05-02,Esther Musa,Male,59,Rivers,Monitor,Electronics,1,192500,0.02,James,Transfer,Completed,188650.0,3.5
+ORD0160,2026-06-28,David Ibrahim,Female,58,Kaduna,Desk,Furniture,4,135000,0.02,Mary,Cash,Completed,529200.0,3.5
+ORD0197,2026-02-24,Fatima Johnson,Female,52,Plateau,Printer,Electronics,2,180000,0.1,Daniel,Card,Returned,324000.0,2.5
+ORD0050,2026-04-19,David Yusuf,Male,59,Kano,Office Table,Furniture,7,220500,0.0,Esther,Card,Completed,1543500.0,3.1
+ORD0081,2026-06-28,Joseph Ibrahim,Female,19,Rivers,External Drive,Storage,7,85000,0.0,Mary,Card,Cancelled,595000.0,3.8
+ORD0035,2026-04-11,Emeka Ibrahim,Male,25,Kogi,Monitor,Electronics,2,192500,0.05,Grace,POS,Pending,365750.0,2.8
+ORD0008,2026-02-22,Michael Yusuf,Female,43,Enugu,Headset,Accessories,5,29400,0.02,Grace,POS,Pending,144060.0,3.4
+ORD0111,2026-04-10,Grace Williams,Male,55,Nasarawa,Smartphone,Electronics,2,280000,0.15,James,Cash,Completed,476000.0,
+ORD0092,2026-03-09,Paul Eze,Female,62,Nasarawa,Mouse,Accessories,5,18900,0.15,Daniel,Card,Completed,80325.0,4.8
+ORD0084,2026-05-10,Peter Yusuf,Male,57,Nasarawa,Mouse,Accessories,7,19800,0.02,Grace,Cash,Cancelled,135828.0,4.9
+ORD0026,2026-01-21,David Smith,Female,37,Rivers,Headset,Accessories,4,28000,0.0,Daniel,Cash,Completed,112000.0,2.6
+ORD0185,2026-06-16,David Okafor,Female,42,Nasarawa,Desk,Furniture,3,165000,0.1,Daniel,POS,Completed,445500.0,2.5
+ORD0090,2026-02-07,Fatima Johnson,Male,50,Kogi,Laptop,Electronics,3,405000,0.1,Daniel,Card,Completed,1093500.0,2.2
+ORD0009,2026-05-09,Paul Smith,Female,25,Rivers,Headset,Accessories,1,30800,0.0,Daniel,Card,Completed,30800.0,3.5
+ORD0014,2026-05-14,John Musa,Female,45,Kaduna,External Drive,Storage,5,76500,0.0,Esther,Transfer,Completed,382500.0,3.8
+ORD0060,2026-07-24,Emeka Bello,Female,65,Abuja FCT,Monitor,Electronics,1,192500,0.15,Samuel,Transfer,Completed,163625.0,3.7
+ORD0175,2026-03-16,Chinedu Bello,Male,41,Plateau,Smartphone,Electronics,7,252000,0.05,James,Cash,Completed,1675800.0,3.0
+ORD0132,2026-05-05,Mary Adeyemi,Male,42,Enugu,Laptop,Electronics,6,495000,0.15,Grace,Transfer,Cancelled,2524500.0,4.0
+ORD0018,2026-05-10,Grace Smith,Male,61,,Monitor,Electronics,1,175000,0.05,Esther,POS,Pending,166250.0,4.6
+ORD0073,2026-02-25,Esther Musa,Female,60,Benue,Office Table,Furniture,1,210000,0.0,Mary,POS,Completed,210000.0,3.5
+ORD0179,2026-03-21,Joseph Yusuf,Male,32,Enugu,External Drive,Storage,7,89250,0.05,Grace,Card,Completed,593512.5,4.2
+ORD0135,2026-07-16,Daniel Yusuf,Male,34,Nasarawa,Smartphone,Electronics,4,308000,0.15,Samuel,POS,Returned,1047200.0,2.8
+ORD0172,2026-03-13,Michael Eze,Male,63,Kaduna,Laptop,Electronics,1,472500,0.1,James,Cash,Completed,425250.0,3.7
+ORD0187,2026-07-20,Paul Adeyemi,Female,30,Enugu,Desk,Furniture,4,150000,,Esther,Cash,Completed,570000.0,3.2
+ORD0064,2026-03-26,Grace Musa,Female,26,Benue,Desk,Furniture,2,135000,0.05,Daniel,Cash,Cancelled,256500.0,3.0
+ORD0055,2026-01-01,Fatima Eze,Male,30,Enugu,External Drive,Storage,5,89250,0.0,Grace,Cash,Completed,446250.0,4.9
+ORD0108,2026-02-22,Grace Yusuf,Female,52,Kaduna,Office Chair,Furniture,6,95000,0.0,Mary,Transfer,Pending,570000.0,4.2
+ORD0051,2026-05-26,Mary Johnson,Male,29,Enugu,Desk,Furniture,5,157500,0.05,Mary,Transfer,Pending,748125.0,3.6
+ORD0200,2026-07-13,Chinedu Ibrahim,Male,50,Kaduna,Printer,Electronics,2,162000,0.02,Esther,Cash,Returned,317520.0,4.2
+ORD0170,2026-03-21,Ruth Williams,Female,59,Lagos,Smartphone,Electronics,4,308000,0.15,Mary,Cash,Completed,1047200.0,4.9
+ORD0059,2026-05-16,Michael Musa,Female,45,Kogi,Desk,Furniture,4,150000,0.1,James,POS,Completed,540000.0,4.4
+ORD0049,2026-05-24,Blessing Ibrahim,Male,22,Abuja FCT,Keyboard,Accessories,3,36750,0.02,Grace,Cash,Pending,108045.0,4.0
+ORD0089,2026-05-14,John Yusuf,Male,24,Abuja FCT,Keyboard,Accessories,3,35000,0.05,Mary,POS,Pending,99750.0,4.4
+ORD0022,2026-01-07,Chinedu Johnson,Female,33,Kano,Office Table,Furniture,7,220500,0.02,James,POS,Pending,1512630.0,3.1
+ORD0058,2026-03-15,Mary Johnson,Female,33,Rivers,Desk,Furniture,1,165000,0.05,Esther,POS,Pending,156750.0,3.3
+ORD0161,2026-04-25,John Okafor,Female,29,Abuja FCT,Office Chair,Furniture,4,99750,0.02,Samuel,Transfer,Cancelled,391020.0,2.0
+ORD0196,2026-04-15,James Johnson,Male,19,Enugu,Office Chair,Furniture,2,95000,0.15,James,Cash,Completed,161500.0,3.3
+ORD0130,2026-06-18,Aisha Musa,Male,20,Rivers,Desk,Furniture,3,135000,0.02,Esther,Cash,Cancelled,396900.0,2.7
+ORD0038,2026-01-01,Esther Yusuf,Male,51,Plateau,Keyboard,Accessories,1,35000,0.02,James,POS,Cancelled,34300.0,3.9
+ORD0158,2026-05-11,Aisha Williams,Female,27,Abuja FCT,Smartphone,Electronics,5,294000,0.0,Daniel,Cash,Cancelled,1470000.0,4.8
+ORD0192,2026-01-30,Daniel Smith,Female,25,Plateau,Smartphone,Electronics,3,294000,0.02,Grace,Transfer,Pending,864360.0,2.5
+ORD0002,2026-07-07,John Eze,Male,50,Kano,Monitor,Electronics,4,192500,0.02,Esther,Cash,Pending,754600.0,4.5
+ORD0053,2026-05-25,Daniel Adeyemi,Male,24,Enugu,Desk,Furniture,5,150000,0.0,Samuel,POS,Pending,750000.0,2.5
+ORD0150,2026-03-13,John Eze,Male,35,Nasarawa,Monitor,Electronics,3,157500,0.15,Esther,Card,Returned,401625.0,2.3
+ORD0131,2026-01-20,Paul Johnson,Female,59,Abuja FCT,Monitor,Electronics,1,183750,0.0,Mary,Transfer,Returned,183750.0,4.9
+ORD0152,2026-06-10,Ruth Bello,Female,57,Nasarawa,Laptop,Electronics,6,495000,0.1,Grace,Cash,Completed,2673000.0,2.3
+ORD0104,2026-03-08,Sarah Eze,Female,40,Rivers,Smartphone,Electronics,1,294000,0.0,Esther,Cash,Cancelled,294000.0,5.0
+ORD0100,2026-04-15,Chinedu Yusuf,Male,37,Plateau,Monitor,Electronics,1,192500,0.0,Esther,POS,Cancelled,192500.0,4.7
+ORD0117,2026-03-02,Esther Bello,Male,57,Kano,Desk,Furniture,1,135000,0.0,James,Card,Completed,135000.0,4.9
+ORD0088,2026-06-15,Chinedu Eze,Male,40,Benue,Headset,Accessories,7,25200,0.05,James,Cash,Completed,167580.0,4.8
+ORD0075,2026-04-25,John Musa,Male,20,Lagos,Mouse,Accessories,6,19800,0.05,Esther,Card,Pending,112860.0,2.4
+ORD0122,2026-07-06,Chinedu Ibrahim,Female,56,Benue,Office Table,Furniture,7,210000,0.05,Esther,Card,Completed,1396500.0,3.6
+ORD0061,2026-01-30,Grace Bello,Female,62,Kogi,Printer,Electronics,2,198000,0.02,James,Transfer,Completed,388080.0,4.0
+ORD0021,2026-04-06,Aisha Musa,Male,58,Benue,Office Chair,Furniture,3,104500,0.05,Mary,POS,Completed,297825.0,3.8
+ORD0189,2026-06-16,David Musa,Male,63,Kaduna,Printer,Electronics,6,198000,0.02,Samuel,Cash,Pending,1164240.0,4.2
+ORD0072,2026-03-31,Daniel Smith,Female,51,Benue,Router,Networking,5,60500,0.0,Esther,Transfer,Cancelled,302500.0,3.9
+ORD0107,2026-07-16,David Okafor,Female,28,Kano,Printer,Electronics,2,189000,0.0,Mary,Card,Pending,378000.0,2.1
+ORD0015,2026-07-09,Sarah Smith,Male,30,Enugu,Router,Networking,1,57750,0.0,Daniel,Card,Returned,57750.0,4.8
+ORD0093,2026-03-10,,Female,28,Kano,Printer,Electronics,2,189000,0.05,Esther,Transfer,Completed,359100.0,2.8
+ORD0180,2026-05-05,Samuel Williams,Female,65,Kogi,Office Chair,Furniture,3,95000,0.02,Grace,Transfer,Completed,279300.0,2.3
+ORD0103,2026-01-10,David Smith,Female,36,Nasarawa,Printer,Electronics,5,198000,0.05,Grace,Cash,Pending,940500.0,2.3
